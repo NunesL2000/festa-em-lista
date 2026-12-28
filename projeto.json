@@ -1,0 +1,10 @@
+{
+  "nome": "Festa em Lista",
+  "linguagem": "TypeScript",
+  "descricao": "Convidados, compras e orçamento",
+  "execucao": "node app.ts dados.json '{\"acao\":\"orcamento\",\"valor\":100}'",
+  "teste": [
+    "node",
+    "teste.ts"
+  ]
+}
